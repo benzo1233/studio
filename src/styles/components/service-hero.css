@@ -1,0 +1,22 @@
+.service-section {
+  background-color: var(--color-accent);
+  padding: 1rem;
+}
+
+.service-hero figure {
+  background: var(--color-accent);
+  color: var(--color-dk-primary);
+  border: 1px black;
+  border-radius: 0.75rem;
+}
+
+.service-hero figure img {
+  display: block;
+  width: 100%;
+  border-radius: 0.5rem;
+}
+
+.service-hero figcaption {
+  padding-top: 0.75rem;
+  font-size: 1.25rem;
+}

@@ -13,6 +13,7 @@
 /* Components */
 @import "./components/nav.css";
 @import "./components/hero.css";
+@import "./components/service-hero.css";
 @import "./components/card.css";
 @import "./components/contact.css";
 

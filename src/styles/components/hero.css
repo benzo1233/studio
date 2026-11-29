@@ -18,6 +18,17 @@
   justify-content: center;
 }
 
+.hero-img img {
+  border-radius: 0.5rem;
+  /* overflow: hidden;
+  align-self: flex-end; */
+}
+
+/* #hero-section {
+  overflow-y: hidden;
+  height: 100dvh;
+} */
+
 /* Btn used in Hero Call to Action */
 .btn {
   background-color: var(--color-accent);

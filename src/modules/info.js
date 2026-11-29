@@ -1,51 +1,49 @@
 // ===== Spa Services Page ====
 export const spaServices = [
   {
-    title: "Mini Head Spa (30min)",
+    title: "Express Scalp Refresh (30min • 55$)",
     description:
-      "Includes a quick scalp cleanse, steam, and massage to refresh and relax. Ideal for in-between treatments or a mid-week or end-of-day reset.",
+      "Includes Dry scalp Massage, relaxing shampoo, hair conditioning, brief neck and shoulder massage ideal for in between treatments amid week or end of day reset.",
     note: "DOES NOT INCLUDE BLOW DRY.",
   },
   {
-    title: "Signature Head Spa (45min)",
+    title: "Relaxing Headspa (50min • 85$)",
     description:
-      "Includes herbal remedies detoxification foot soak. Scalp cleanse, scalp massage and stimulation, head steam with conditioning.",
+      "Includes herbal Tea foot soak, dry scalp massage, extended relaxing shampoo and scalp massage/conditioning and relaxation with Halo Rinsing System and hand massage",
     note: "DOES NOT INCLUDE BLOW DRY.",
   },
   {
-    title: "Signature Head Spa (60min)",
+    title: "Joon Detoxifying Scalp Treatment (70min • 115$)",
     description:
-      "Includes herbal remedies detoxification foot soak. Scalp cleanse, exfoliate, scalp massage and stimulation, head steam with DEEP conditioning mask.",
+      "Includes Dry Scalp Massage, Herbal scalp steaming & hand massage, Joon Scalp Expoliate scrub, Joon Saffron + Rose shampoo & Scalp Masssage, Joon Saffron + Rose conditioning with Halo Rinsing System, Neck and shoulder massage, and finish with refreshing black tea",
     note: "DOES NOT INCLUDE BLOW DRY.",
   },
   {
-    title: "Ultimate Head Spa (90min)",
+    title: "Organic Hydedration Headspa (50min • 95$)",
     description:
-      "Includes herbal remedies detoxification foot soak. A Personalized 75 min Scalp Treatment Tailored to Your Needs, Starting with a Camera-Assisted Scalp Analysis. Diverse techniques to effectively eliminate all excess buildup from the scalp. Start with a exfoliate scrub.. While your hair underneath steam you get a relaxing hand and arm massage. Then use a clarifying shampoo, followed by a moisturizing shampoo, and finish with a deep conditioning mask. Combined with a deeply soothing scalp massage and a 15 min facial cleanse, massage for the ultimate blend of relaxation and complete scalp and hair rejuvenation.",
+      "Includes herbal foot soak and herbal tea, dry scalp massage, nourishing shampoo, Scalp + head & shoulders massage, nourishing conditioner, relaxing with halo rinsing system, and hand massage (Bested paired with Hyderdratin Facial)",
     note: "DOES NOT INCLUDE BLOW DRY.",
   },
   {
-    title: "Luxury Head Spa + Mini Facial (75min)",
+    title: "Headspa Full Exprients (90min • 145$)",
     description:
-      "Includes herbal remedies detoxification foot soak. A Personalized 75 min Scalp Treatment Tailored to Your Needs, Starting with a Camera-Assisted Scalp Analysis. Diverse techniques to effectively eliminate all excess buildup from the scalp. Start with a exfoliate scrub.. While your hair underneath steam you get a relaxing hand and arm massage. Then use a clarifying shampoo, followed by a moisturizing shampoo, and finish with a deep conditioning mask. Combined with a deeply soothing scalp massage and a mini facial for the ultimate blend of relaxation and complete scalp and hair rejuvenation.",
+      "Includes herbal foot soak & herbal tea, Facial, Remove makeup & clenase, facial exfoliate and massage, anti aging face mask, finish with toners & Hocaronic serum, dry scalp massage, deep cleansing shampoo, scalp + neck & shoulders massage, deep conditioning, relaxing with halo rinsing system, and hand massage.",
     note: "DOES NOT INCLUDE BLOW DRY.",
   },
 ];
 
 export const addons = [
   {
-    title: "Facial Add On",
-    description:
-      "Enhance your head spa with a refreshing facial for added relaxation and glow.",
+    title: "Ozone Nano Hair Mask (20$)",
+    description: "???",
   },
   {
-    title: "Scalp Exfoliate Add On",
-    description: "Removes buildup and promotes a healthier, cleaner scalp.",
+    title: "Mim Facial Massage (45$)",
+    description: "???",
   },
   {
-    title: "Steam with Deep Conditioning Mask",
-    description:
-      "Deeply hydrates, strengthens and restores softer, healthier hair.",
+    title: "Full Facial Massage (60$)",
+    description: "Comes with exfoliating collagen mask for health.",
   },
   {
     title: "Blow Dry",
@@ -58,27 +56,39 @@ export const addons = [
 export const waxServices = [
   {
     title: "Face",
-    items: ["Eyebrow Wax", "Sideburns", "Lip Wax", "Full Face", "Nose"],
+    items: [
+      "Eyebrow Wax (15$)",
+      "Lip Wax (12$)",
+      "Chin Wax (15$)",
+      "Sideburns (15$)",
+      "Full Face (40$)",
+      "Nose (12$)",
+    ],
   },
   {
     title: "Arms",
-    items: ["Half Arms", "Full Arms"],
+    items: ["Half Arms (30$)", "Full Arms (50$)"],
   },
   {
     title: "Legs",
-    items: ["Half Legs", "Full Legs"],
+    items: ["Half Legs (45$)", "Full Legs (70$)"],
   },
   {
     title: "Body",
-    items: ["Under Arms", "Bikini", "French Bikini", "Brazilian", "Back"],
+    items: [
+      "Under Arms (30$)",
+      "Bikini (45$)",
+      "French Bikini (55$)",
+      "Back (65$)",
+    ],
   },
   {
     title: "Special Combos",
     items: [
-      "Brow and Lip",
-      "Full ace and Brow",
-      "Underarm and Bikini",
-      "Brazilian and underarm",
+      "Brow + Lip (25$)",
+      "Brow + Lip + Chin (35$)",
+      "Full Face + Brow (50$)",
+      "Underarm + Bikini (70$)",
     ],
   },
 ];
@@ -88,34 +98,30 @@ export const waxServices = [
 export const permBrowServices = [
   {
     items: [
-      "Microshading Eyebrows (New Set)",
-      "Microshading Eyebrows (Fill in)",
-      "Microblading / Hair-stroke Eyeblows (New Set)",
-      "Microblading Eyebrows (Fill in)",
-      "Combination microshading and microblading Eyebrows (New Set)",
-      "Combination microshading and microblading Eyebrows (Fill In)",
+      "Combination Microshading and microblading Eyebrows (New Set • 500$)",
+      "Combination Microshading and microblading Eyebrows (Fill In • 300$)",
     ],
   },
 ];
 
 export const browLashServices = [
   {
-    title: "Lash Lift and Tint",
+    title: "Lash Lift + Tint (95$)",
     description:
       "Lifts and curls natural lashes while adding rich color for a brighter more eye open look",
   },
   {
-    title: "Eyebrow tint",
+    title: "Eyebrow Tint (30$)",
     description:
       "Enhances brow color and definition for a fuller, polished appearance",
   },
   {
-    title: "Eyebrow and Lamination",
+    title: "Eyebrow Lamination (85$)",
     description:
       "Smooths and sets brow hairs into a lifted, fuller looking shape",
   },
   {
-    title: "Brow Lamination",
+    title: "Brow Lamination + Tint (100$)",
     description: "Lamination plus tint for a fuller, more defined brow look",
   },
 ];
