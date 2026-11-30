@@ -7,13 +7,13 @@ export const spaServices = [
     note: "DOES NOT INCLUDE BLOW DRY.",
   },
   {
-    title: "Relaxing Headspa (50min • 85$)",
+    title: "Relaxing Headspa (45min • 85$)",
     description:
       "Includes herbal Tea foot soak, dry scalp massage, extended relaxing shampoo and scalp massage/conditioning and relaxation with Halo Rinsing System and hand massage",
     note: "DOES NOT INCLUDE BLOW DRY.",
   },
   {
-    title: "Joon Detoxifying Scalp Treatment (70min • 115$)",
+    title: "Joon Detoxifying Scalp Treatment (60min • 125$)",
     description:
       "Includes Dry Scalp Massage, Herbal scalp steaming & hand massage, Joon Scalp Expoliate scrub, Joon Saffron + Rose shampoo & Scalp Masssage, Joon Saffron + Rose conditioning with Halo Rinsing System, Neck and shoulder massage, and finish with refreshing black tea",
     note: "DOES NOT INCLUDE BLOW DRY.",
@@ -25,7 +25,7 @@ export const spaServices = [
     note: "DOES NOT INCLUDE BLOW DRY.",
   },
   {
-    title: "Headspa Full Exprients (90min • 145$)",
+    title: "Headspa Full Exprients (90min • 155$)",
     description:
       "Includes herbal foot soak & herbal tea, Facial, Remove makeup & clenase, facial exfoliate and massage, anti aging face mask, finish with toners & Hocaronic serum, dry scalp massage, deep cleansing shampoo, scalp + neck & shoulders massage, deep conditioning, relaxing with halo rinsing system, and hand massage.",
     note: "DOES NOT INCLUDE BLOW DRY.",
@@ -34,20 +34,24 @@ export const spaServices = [
 
 export const addons = [
   {
-    title: "Ozone Nano Hair Mask (20$)",
-    description: "???",
+    title: "Ozone Micro-mist Nano Hair Steamer (30$)",
+    description:
+      "Designed for deep conditioning, scalp care and repair damaging hair. It helps treatment absorb more effectively, leaving hair softer, smoother.",
   },
   {
-    title: "Mim Facial Massage (45$)",
-    description: "???",
+    title: "Mini Facial Massage (45$)",
+    description:
+      "Enhance your headspa with refreshing acial including facial cleanse and massages, finishing with facial toner and serum.",
   },
   {
     title: "Full Facial Massage (60$)",
-    description: "Comes with exfoliating collagen mask for health.",
+    description:
+      "Including facial clease, exfoliate, massages, mask (Collagen/Aloe vera/Rose Petal). finishing with toner and face/eye serum.",
   },
   {
-    title: "Blow Dry",
-    description: "Does not include styling.",
+    title: "Blow Dry (10$)",
+    description:
+      "Products included at the self dry station and Does not include styling.",
   },
 ];
 
@@ -98,30 +102,44 @@ export const waxServices = [
 export const permBrowServices = [
   {
     items: [
-      "Combination Microshading and microblading Eyebrows (New Set • 500$)",
-      "Combination Microshading and microblading Eyebrows (Fill In • 300$)",
+      "Microshading Eyebrows (New Set • 350$)",
+      "Microshading Eyebrows (Touch up • 200$)",
+      "Nanobrows/Hair stroke (New Set • 450$)",
+      "Nanobrows/Hair stroke (Touch up) • 300$)",
+      "Combination Microshading and Nano brows (New Set • 550$)",
+      "Combination Microshading and Nano brows (Fill In • 400$)",
     ],
   },
 ];
 
+// Need Description
 export const browLashServices = [
+  {
+    title: "Lash Lift (60$)",
+    description: "",
+  },
   {
     title: "Lash Lift + Tint (95$)",
     description:
-      "Lifts and curls natural lashes while adding rich color for a brighter more eye open look",
+      "",
   },
   {
-    title: "Eyebrow Tint (30$)",
+    title: "Eyebrow Tint (45$)",
     description:
-      "Enhances brow color and definition for a fuller, polished appearance",
+      "",
+  },
+  {
+    title: "Eyebrow Tint and Wax (55$)",
+    description:
+      "",
   },
   {
     title: "Eyebrow Lamination (85$)",
     description:
-      "Smooths and sets brow hairs into a lifted, fuller looking shape",
+      "",
   },
   {
-    title: "Brow Lamination + Tint (100$)",
-    description: "Lamination plus tint for a fuller, more defined brow look",
+    title: "Brow Lamination + Tint (125$)",
+    description: "",
   },
 ];
