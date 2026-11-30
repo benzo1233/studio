@@ -8,7 +8,7 @@ import {
 } from "./info.js";
 
 const toggleMenu = document.querySelector(".menu-toggle");
-const dropDownMenu = document.querySelector(".menu-overlay");
+const dropDownMenu = document.querySelector(".mobile-nav");
 
 toggleMenu.addEventListener("click", () => {
   dropDownMenu.classList.toggle("active");
@@ -21,7 +21,7 @@ function createCard(title = "", description = "", items = "", note = "") {
         ${title ? `<h4>${title}</h4>` : ""}
         ${description ? `<p>${description}</p>` : ""}
         ${note ? `<p>${note}</p>` : ""}
-        ${items ? `<ul>${items.map((item) => `<li>${item}</li>`).join("")}</ul>` : ""}
+        ${items ? `<div>${items.map((item) => `<p>${item}</p>`).join("")}</div>` : ""}
       </div>
     </article>
   `;

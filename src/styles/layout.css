@@ -1,8 +1,17 @@
 /* ===== HEADER ====*/
 header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
   flex-shrink: 0;
   background-color: var(--color-primary);
   color: var(--color-accent);
+}
+
+body {
+  padding-top: 76px;
 }
 
 /* ===== MAIN CONTENT  ====*/
@@ -10,18 +19,12 @@ main {
   display: flex;
   flex-direction: column;
   position: relative;
+  /* height: 100dvh; */
   flex: 1;
   gap: var(--padding-mobile);
   padding: var(--padding-mobile);
   background-color: var(--color-primary);
   color: var(--color-accent);
-}
-
-/* =====  Pg-Content, Main Wrapper  ==== */
-.pg-content {
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
 }
 
 /* ===== Footer ==== */
@@ -52,5 +55,10 @@ img {
     flex-direction: row;
     align-items: center;
     padding: 0 4.375rem;
+    /* height: calc(100dvh - 88px); */
+  }
+
+  body {
+    padding-top: 88px;
   }
 }

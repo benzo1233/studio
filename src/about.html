@@ -11,28 +11,28 @@
   </head>
   <body>
     <header>
-      <nav class="navbar">
-        <div class="navbar-brand">
-          <p class="navbar-logo">Lily Studio</p>
+      <nav class="nav">
+        <div class="nav-brand">
+          <p class="nav-logo">Lily Studio</p>
         </div>
-        <div class="navbar-actions">
+        <div class="nav-actions">
           <button class="menu-toggle">
             <i class="fa-solid fa-bars"></i>
           </button>
         </div>
 
         <!-- TODO: for Desktop -->
-        <ul class="nav-links">
+        <ul class="desktop-nav-links">
           <li><a href="index.html">Home</a></li>
           <li><a href="services.html">Services</a></li>
-          <li><a href="about.html">About</a></li>
+          <li><a href="about.html"><span style="text-decoration: underline;">About</span></a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
       </nav>
     </header>
     <main>
       <p>About Page in Progress...</p>
-      <div class="menu-overlay">
+      <div class="mobile-nav">
         <button
           type="button"
           onclick="this.parentElement.classList.remove('active')"
@@ -40,7 +40,7 @@
         >
           <i class="fa-solid fa-xmark" aria-hidden="true"></i>
         </button>
-        <ul class="menu-overlay-links">
+        <ul class="mobile-nav-links">
           <li><a href="index.html">Home</a></li>
           <li>
             <span class="mobile-services-label">

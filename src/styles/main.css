@@ -18,5 +18,5 @@
 @import "./components/contact.css";
 
 /* Pages */
-@import "./pages/home.css";
 @import "./pages/services.css";
+@import "./pages/home.css"

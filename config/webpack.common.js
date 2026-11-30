@@ -15,10 +15,6 @@ export default {
       template: "./src/index.html",
     }),
     new HtmlWebpackPlugin({
-      filename: "services.html",
-      template: "./src/services.html",
-    }),
-    new HtmlWebpackPlugin({
       filename: "contact.html",
       template: "./src/contact.html",
     }),
@@ -27,12 +23,16 @@ export default {
       template: "./src/about.html",
     }),
     new HtmlWebpackPlugin({
+      filename: "services.html",
+      template: "./src/services/services.html",
+    }),
+    new HtmlWebpackPlugin({
       filename: "brows.html",
-      template: "./src/brows.html",
+      template: "./src/services/brows.html",
     }),
     new HtmlWebpackPlugin({
       filename: "wax.html",
-      template: "./src/wax.html",
+      template: "./src/services/wax.html",
     }),
   ],
   module: {

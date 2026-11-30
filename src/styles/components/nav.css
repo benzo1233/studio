@@ -7,62 +7,74 @@ nav {
   color: var(--color-text);
 }
 
-.navbar-brand,
-.navbar-actions {
+.nav-brand,
+.nav-actions {
   display: flex;
   flex-direction: row;
   justify-content: center;
   align-items: center;
 }
 
-.navbar-actions {
+.nav-actions {
   gap: 2rem;
   justify-content: space-between;
 }
 
-.navbar-logo {
+.nav-logo {
   font-size: var(--font-size-xl);
   font-family: var(--font-heading);
   font-weight: 100;
+  z-index: 1001;
 }
 
 .menu-toggle {
   background: none;
   border: none;
   color: var(--color-text);
+  min-height: 44px;
+  min-width: 44px;
+}
+
+.menu-toggle .fa-bars {
+  font-size: 1rem;
 }
 
 /* ===== Desktop links (hidden on mobile) ==== */
-.nav-links {
+.desktop-nav-links {
   display: none;
 }
 
-.nav-links a {
+.desktop-nav-links a {
   text-decoration: none;
   color: var(--color-text);
 }
 
+.desktop-nav-links li {
+  min-height: 44px;
+  min-width: 44px;
+  display: flex;
+  align-items: center;
+}
+
 /* ===== Mobile Menu OVERLAY ====*/
-.menu-overlay {
+.mobile-nav {
   position: fixed;
   inset: 0;
   /*equivalent to top,bottom,left,right = 0*/
   z-index: 1000;
   background-color: var(--color-primary);
   color: var(--color-dk-primary);
-  /* overflow-y: auto; */
-
   display: flex;
   justify-content: center;
   align-items: center;
   display: none;
 }
 
-.menu-overlay.active {
+.mobile-nav.active {
   display: flex;
 }
 
-.menu-overlay-links {
+.mobile-nav-links {
   display: flex;
   flex-direction: column;
   text-align: center;
@@ -75,7 +87,7 @@ nav {
   padding: 4rem 0 1rem;
 }
 
-.menu-overlay-links li a {
+.mobile-nav-links li a {
   color: var(--color-text);
   text-decoration: none;
 }
@@ -102,7 +114,7 @@ nav {
   min-height: 44px;
 }
 
-/* DROPDOWN from w3c*/
+/* ===== DROPDOWN from w3c ====*/
 .dropdown {
   position: relative;
 }
@@ -159,8 +171,8 @@ nav {
   border: 0;
   color: var(--color-text);
   cursor: pointer;
-  height: 42px;
-  width: 42px;
+  min-height: 44px;
+  min-width: 44px;
   font-size: 1.5rem;
   font-weight: 200;
 }
@@ -170,11 +182,15 @@ nav {
     display: none;
   }
 
+  .nav-logo {
+    font-size: var(--font-size-xl);
+  }
+
   nav {
     padding: 1rem 4.375rem;
   }
 
-  .nav-links {
+  .desktop-nav-links {
     display: flex;
     flex-direction: row;
     justify-content: center;
@@ -184,7 +200,7 @@ nav {
     list-style: none;
   }
 
-  .nav-links a {
+  .desktop-nav-links a {
     text-decoration: none;
   }
 }

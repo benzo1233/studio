@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="en" class="brow-page">
+<html lang="en" class="wax-page">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Brows</title>
+    <title>Wax</title>
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
@@ -11,18 +11,18 @@
   </head>
   <body>
     <header>
-      <nav class="navbar">
-        <div class="navbar-brand">
-          <p class="navbar-logo">Lily Studio</p>
+      <nav class="nav">
+        <div class="nav-brand">
+          <p class="nav-logo">Lily Studio</p>
         </div>
-        <div class="navbar-actions">
+        <div class="nav-actions">
           <button class="menu-toggle">
             <i class="fa-solid fa-bars"></i>
           </button>
         </div>
 
         <!-- MOBILE -->
-        <div class="menu-overlay">
+        <div class="mobile-nav">
           <button
             type="button"
             onclick="this.parentElement.classList.remove('active')"
@@ -30,7 +30,7 @@
           >
             <i class="fa-solid fa-xmark" aria-hidden="true"></i>
           </button>
-          <ul class="menu-overlay-links">
+          <ul class="mobile-nav-links">
             <li><a href="index.html">Home</a></li>
             <li>
               <span class="mobile-services-label">
@@ -49,12 +49,12 @@
             <li><a href="contact.html">Contact</a></li>
           </ul>
         </div>
-        <!-- TODO: for Desktop -->
-        <ul class="nav-links">
+
+        <!-- Desktop -->
+        <ul class="desktop-nav-links">
           <li><a href="index.html">Home</a></li>
-          <!-- <li><a href="services.html">Services</a></li> -->
           <div class="dropdown">
-            <button class="dropbtn">Services</button>
+            <button class="dropbtn"><span style="text-decoration: underline;">Services</span></button>
             <div class="dropdown-content">
               <a href="services.html">Headspa</a>
               <a href="wax.html">Wax</a>
@@ -69,7 +69,7 @@
 
     <main class="service-content">
       <section class="service-hero">
-        <img src="./imgs/serviceHero.png" alt="" />
+        <img src="../imgs/serviceHero.png" alt="" />
         <div class="service-hero-txt">
           <h2>Beauty That Feels Like Home</h2>
           <div class="hero-divider"></div>
@@ -77,10 +77,8 @@
       </section>
 
       <section>
-        <h3>Brow & Lashes Services</h3>
-        <div class="brow-card-grid"></div>
-        <h3>Perm Brow Services</h3>
-        <div class="perm-card-grid"></div>
+        <h3>Wax Services</h3>
+        <div class="wax-card-grid"></div>
       </section>
     </main>
 
