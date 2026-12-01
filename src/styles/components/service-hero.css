@@ -1,7 +1,39 @@
-.service-section {
-  background-color: var(--color-accent);
+.service-container {
+  display: flex;
+  place-items: center;
+  flex-direction: column;
+  gap: 2rem;
   padding: 1rem;
 }
+
+.service-section {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.service-section .figure img {
+  /* min-width: 320px; */
+  flex: 1;
+  border-radius: 25px;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  padding-bottom: 1rem;
+}
+
+.service-section .btn {
+  border: none;
+  background-color: var(--color-accent);
+  color: var(--color-dk-primary)
+}
+
+.figcaption {
+  display: flex;
+  flex-direction: column;
+  color: var(--color-accent)
+}
+
+/* ===== */
 
 .service-hero figure {
   background: var(--color-accent);
@@ -13,7 +45,7 @@
 .service-hero figure img {
   display: block;
   width: 100%;
-  border-radius: 0.5rem;
+  border-radius: 25px;
 }
 
 .service-hero figcaption {

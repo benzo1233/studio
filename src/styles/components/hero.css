@@ -91,6 +91,7 @@
 
   .hero-img img {
     min-height: 80vh;
+    /* width: 90%; */
     object-fit: cover;
   }
 }

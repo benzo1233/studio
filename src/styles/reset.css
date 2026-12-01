@@ -79,4 +79,5 @@ h6 {
 /* special html tag below is to fill in color for the sides of Dynamic Island for iphones */
 html {
   background-color: var(--color-primary);
+  scroll-behavior: smooth;
 }
