@@ -64,7 +64,6 @@ nav {
   z-index: 1000;
   background-color: var(--color-primary);
   color: var(--color-dk-primary);
-  display: flex;
   justify-content: center;
   align-items: center;
   display: none;
@@ -182,10 +181,6 @@ nav {
     display: none;
   }
 
-  .nav-logo {
-    font-size: var(--font-size-xl);
-  }
-
   nav {
     padding: 1rem 4.375rem;
   }
@@ -198,9 +193,5 @@ nav {
     gap: 3rem;
     text-decoration: none;
     list-style: none;
-  }
-
-  .desktop-nav-links a {
-    text-decoration: none;
   }
 }

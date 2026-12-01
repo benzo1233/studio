@@ -25,11 +25,6 @@
     #scrollTarget {
         scroll-margin-top: 164px;
     }
-
-    .service-section {
-        flex-wrap: wrap;
-
-    }
 }
 
 @media (min-width: 668px) {

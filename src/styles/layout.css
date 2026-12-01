@@ -30,16 +30,37 @@ main {
 /* ===== Footer ==== */
 footer {
   display: flex;
+  flex-direction: column;
   justify-content: space-between;
   font-size: small;
   flex-shrink: 0;
   padding: var(--padding-mobile);
   color: var(--color-text);
-  background-color: var(--color-secondary);
+  /* background-color: var(--color-secondary); */
+  background-color: var(--color-primary);
+}
+
+#footer .footer-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.divider {
+  width: 90vw;
+  height: 2px;
+  align-self: center;
+  margin: 0 1rem;
+  background-color: var(--color-accent);
 }
 
 .footer-info {
-  text-align: end;
+  display: flex;
+  flex-direction: column;
+  place-items: center;
+  /* text-align: end; */
+  /* padding-right: 70px; */
 }
 
 /* ===== MISC ==== */
@@ -61,4 +82,30 @@ img {
   body {
     padding-top: 88px;
   }
+
+  #footer .footer-content {
+    flex-direction: row;
+    justify-content: space-between;
+    text-align: right;
+    padding: 0 70px;
+  }
+
+  #footer .footer-content .icons {
+    padding-right: 0;
+  }
+
+  #footer .footer-content .footer-info {
+    align-items: flex-end;
+  }
+
+  #footer {
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .divider {
+    margin-bottom: 1rem;
+
+  }
+
 }
