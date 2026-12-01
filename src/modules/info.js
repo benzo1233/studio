@@ -120,23 +120,19 @@ export const browLashServices = [
   },
   {
     title: "Lash Lift + Tint (95$)",
-    description:
-      "",
+    description: "",
   },
   {
     title: "Eyebrow Tint (45$)",
-    description:
-      "",
+    description: "",
   },
   {
     title: "Eyebrow Tint and Wax (55$)",
-    description:
-      "",
+    description: "",
   },
   {
     title: "Eyebrow Lamination (85$)",
-    description:
-      "",
+    description: "",
   },
   {
     title: "Brow Lamination + Tint (125$)",

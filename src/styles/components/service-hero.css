@@ -24,13 +24,13 @@
 .service-section .btn {
   border: none;
   background-color: var(--color-accent);
-  color: var(--color-dk-primary)
+  color: var(--color-dk-primary);
 }
 
 .figcaption {
   display: flex;
   flex-direction: column;
-  color: var(--color-accent)
+  color: var(--color-accent);
 }
 
 /* ===== */
