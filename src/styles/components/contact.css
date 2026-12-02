@@ -3,7 +3,7 @@
   flex-direction: column;
   align-items: start;
   justify-content: center;
-  height: 90dvh;
+  height: calc(100dvh - 76px);
   gap: 1rem;
 }
 

@@ -50,6 +50,10 @@
   padding: 0rem 0 2rem 0;
 }
 
+.service-hero img {
+  border-radius: 15px;
+}
+
 .service-hero-txt {
   display: flex;
   flex-direction: column;
@@ -58,8 +62,8 @@
 
 .hero-divider {
   height: 2px;
-  width: 75%;
-  background-color: var(--color-dk-primary);
+  width: 100%;
+  background-color: var(--color-accent);
 }
 
 @media (min-width: 1200px) {
